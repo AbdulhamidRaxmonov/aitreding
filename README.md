@@ -254,3 +254,28 @@ Returned to Flutter app for display
 
 ## 📄 License
 MIT License — Free to use for educational and commercial purposes.
+
+## Features
+
+### Backend (Laravel)
+- REST API with Laravel Sanctum authentication
+- 9 database migrations
+- OpenAI GPT-4o powered chart analysis
+- 4 subscription plans (Free, Basic, Pro, Premium)
+- Trading signals with premium locking
+- Trading journal with P&L tracking
+- Firebase push notifications
+- Bootstrap 5 admin panel
+
+### Mobile App (Flutter)
+- Dark-themed professional UI
+- Splash, onboarding & authentication screens
+- Home dashboard with market overview
+- Chart upload & AI analysis
+- Signals with premium access control
+- Subscription plan management
+- User profile screen
+
+## Setup
+
+See `backend/.env.example` for backend configuration and `flutter/pubspec.yaml` for Flutter dependencies.
