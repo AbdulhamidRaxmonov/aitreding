@@ -1,0 +1,35 @@
+# Laravel
+backend/.env
+backend/vendor/
+backend/node_modules/
+backend/storage/logs/*.log
+backend/storage/app/public/
+backend/bootstrap/cache/*.php
+backend/public/storage
+
+# Flutter
+flutter/.dart_tool/
+flutter/.flutter-plugins
+flutter/.flutter-plugins-dependencies
+flutter/.packages
+flutter/build/
+flutter/.pub-cache/
+flutter/android/.gradle/
+flutter/android/local.properties
+flutter/android/key.properties
+flutter/ios/Pods/
+flutter/ios/.symlinks/
+flutter/ios/Flutter/Flutter.framework
+flutter/ios/Flutter/Flutter.podspec
+flutter/ios/Runner.xcworkspace/xcshareddata/
+flutter/.idea/
+flutter/*.iml
+flutter/android/app/google-services.json
+flutter/ios/Runner/GoogleService-Info.plist
+
+# General
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+.env
